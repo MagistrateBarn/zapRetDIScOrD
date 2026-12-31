@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://magistratebarn.github.io/zapRetDIScOrD/sitemap.xml

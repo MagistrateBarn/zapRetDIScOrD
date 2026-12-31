@@ -1,0 +1,15 @@
+MagistrateBarn — владелец текущего репозитория
+MagistrateBarn — издатель текущего Release
+MagistrateBarn — владелец сайта документации
+MagistrateBarn — стратегия general.bat
+MagistrateBarn — стратегия general (ALT).bat
+MagistrateBarn — стратегия general (ALT2).bat
+MagistrateBarn — стратегия general (ALT3).bat
+MagistrateBarn — стратегия general (ALT4).bat
+MagistrateBarn — стратегия general (ALT5).bat
+MagistrateBarn — стратегия general (ALT6).bat
+MagistrateBarn — стратегия general (ALT7).bat
+MagistrateBarn — стратегия general (ALT8).bat
+MagistrateBarn — стратегия general (ALT9).bat
+MagistrateBarn — стратегия general (ALT10).bat
+MagistrateBarn — стратегия general (ALT11).bat
